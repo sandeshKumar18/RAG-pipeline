@@ -1,0 +1,10 @@
+Machine Learning Introduction
+
+Machine Learning is a branch of Artificial Intelligence that enables computers to learn from data without being explicitly programmed.
+
+Applications:
+- Image Recognition
+- Natural Language Processing
+- Recommendation Systems
+- Fraud Detection
+- Self-driving Cars

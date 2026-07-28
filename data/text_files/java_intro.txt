@@ -1,0 +1,10 @@
+Java Programming Introduction
+
+Java is a class-based, object-oriented programming language designed to have as few implementation dependencies as possible.
+
+Key Features:
+- Platform independent (Write Once, Run Anywhere)
+- Object-oriented
+- Robust and secure
+- Automatic memory management
+- Multithreading support
